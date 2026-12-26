@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="900" height="330" rx="18" fill="#f7f9fc"/><text x="450" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#24324a">Step 7 · Prediction examples</text>
+<g font-family="Arial,sans-serif" text-anchor="middle"><rect x="90" y="85" width="210" height="165" rx="12" fill="#e8f2fb" stroke="#7da6ce"/><rect x="345" y="85" width="210" height="165" rx="12" fill="#e8f2fb" stroke="#7da6ce"/><rect x="600" y="85" width="210" height="165" rx="12" fill="#fff0e5" stroke="#d99a68"/>
+<text x="195" y="145" font-size="22" fill="#345b7e">Image</text><text x="450" y="145" font-size="22" fill="#345b7e">Image</text><text x="705" y="145" font-size="22" fill="#8a542d">Image</text>
+<text x="195" y="190" font-size="15" fill="#345b7e">True / Predicted</text><text x="450" y="190" font-size="15" fill="#345b7e">True / Predicted</text><text x="705" y="190" font-size="15" fill="#8a542d">True / Predicted</text>
+<text x="195" y="220" font-size="12" fill="#526174">Generated from test set</text><text x="450" y="220" font-size="12" fill="#526174">Generated from test set</text><text x="705" y="220" font-size="12" fill="#526174">Generated from test set</text></g>
+<text x="450" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#9a5b31">Placeholders only — actual images and predictions are created by the notebook</text></svg>

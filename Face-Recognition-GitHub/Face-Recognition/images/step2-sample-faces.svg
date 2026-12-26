@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="900" height="330" rx="18" fill="#f7f9fc"/><text x="450" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#24324a">Step 2 · Sample face images</text>
+<g stroke="#8c9aab" stroke-width="2" fill="#e8edf3"><rect x="90" y="85" width="150" height="170" rx="10"/><rect x="275" y="85" width="150" height="170" rx="10"/><rect x="460" y="85" width="150" height="170" rx="10"/><rect x="645" y="85" width="150" height="170" rx="10"/></g>
+<g fill="#c2ccd8" stroke="#8494a8" stroke-width="2"><ellipse cx="165" cy="157" rx="38" ry="49"/><ellipse cx="350" cy="157" rx="38" ry="49"/><ellipse cx="535" cy="157" rx="38" ry="49"/><ellipse cx="720" cy="157" rx="38" ry="49"/></g>
+<g fill="#53657a"><circle cx="151" cy="147" r="4"/><circle cx="179" cy="147" r="4"/><circle cx="336" cy="147" r="4"/><circle cx="364" cy="147" r="4"/><circle cx="521" cy="147" r="4"/><circle cx="549" cy="147" r="4"/><circle cx="706" cy="147" r="4"/><circle cx="734" cy="147" r="4"/></g>
+<g stroke="#53657a" stroke-width="2" fill="none"><path d="M153 181 Q165 190 177 181 M338 181 Q350 190 362 181 M523 181 Q535 190 547 181 M708 181 Q720 190 732 181"/></g>
+<g font-family="Arial,sans-serif" font-size="14" fill="#526174" text-anchor="middle"><text x="165" y="280">Sample A</text><text x="350" y="280">Sample B</text><text x="535" y="280">Sample C</text><text x="720" y="280">Sample D</text></g>
+<text x="450" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#9a5b31">Illustrative placeholders only — not real people or dataset samples</text></svg>
