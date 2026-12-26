@@ -1,3 +1,7 @@
+# 115-1 人工智慧期末報告
+
+# 成員:11224106謝佩錡
+
 # 使用 Google Colab 與機器學習實現人臉識別
 
 本專案依據 Toolify 文章〈使用 Google Colab 和機器學習實現人臉識別〉整理，並以 Google Colab、OpenCV、NumPy 與 Scikit-learn 建立一個以人工神經網路（ANN / MLPClassifier）進行人臉影像分類的教學流程。
